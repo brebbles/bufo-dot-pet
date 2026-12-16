@@ -4,18 +4,23 @@ Make a close-up frog companion with open eyes, a flat muzzle and a bit of side-e
 
 These steps were used with a Dot in a Personal ChatGPT account. You don't need a separate Business workspace for this setup. Your Dot needs to support custom pets.
 
-## Install from a finished sprite sheet
+## Quick install if someone sent you the sprite sheet
 
-1. Save the original transparent PNG or WebP that you have permission to use. A preview, GIF or screenshot won't work.
-2. Open your Dot chat in your Personal ChatGPT account and attach the sheet.
-3. Paste this:
+You need two things: **this repo link and the finished transparent v2 sprite sheet** (PNG or WebP). The sheet isn't hosted in this repo. A preview, GIF, screenshot or head reference isn't a substitute.
+
+1. Save the original PNG or WebP you were sent. Use only artwork you have permission to use.
+2. Open your Dot chat in your Personal ChatGPT account and attach the file itself.
+3. Send this prompt with the attachment:
 
 ```text
-Use the attached v2 sprite sheet to create a custom pet named
-Bufo Close-Up. Use the artwork as-is. Validate it and show me the animation
-preview. Once it passes, create and select the pet. If Pets isn't available
-here, tell me without changing my existing pet.
+Use the attached finished sprite sheet to create and select a custom pet called
+Bufo Close-Up. Use the exact artwork; don't regenerate, crop or recolour it.
+Validate the full sheet and show me an animation preview before creating it.
+If the sheet is missing or invalid, or this Dot can't manage custom pets,
+tell me what's missing and stop without changing my existing pet.
 ```
+
+The repo link is for these instructions; you don't need to paste it into the Dot chat. If you only have the link, see [Generate your own](#generate-your-own) below.
 
 This creates a companion in that account; it doesn't install software or change the Dot's name or avatar. To reuse an existing pet instead, ask for a sprite-sheet update in place and name the pet.
 
