@@ -1,15 +1,17 @@
-# Bufo for ChatGPT Work
+# Bufo for your ChatGPT Dot
 
 Make a close-up frog companion with open eyes, a flat muzzle and a bit of side-eye. When ChatGPT is working, he props a hand under his chin, glances up and blinks.
+
+These steps were used with a Dot in a Personal ChatGPT account. You don't need a separate Business workspace for this setup. Your Dot needs to support custom pets.
 
 ## Install from a finished sprite sheet
 
 1. Save the original transparent PNG or WebP that you have permission to use. A preview, GIF or screenshot won't work.
-2. Attach the sheet to your Dot in ChatGPT. If your Dot can't manage pets, try a ChatGPT Work conversation with Pets support.
+2. Open your Dot chat in your Personal ChatGPT account and attach the sheet.
 3. Paste this:
 
 ```text
-Use the attached v2 sprite sheet to create a custom ChatGPT Work pet named
+Use the attached v2 sprite sheet to create a custom pet named
 Bufo Close-Up. Use the artwork as-is. Validate it and show me the animation
 preview. Once it passes, create and select the pet. If Pets isn't available
 here, tell me without changing my existing pet.
@@ -19,10 +21,10 @@ This creates a companion in that account; it doesn't install software or change 
 
 ## Generate your own
 
-Attach a head reference and, optionally, a thinking reference you have permission to use. Then paste this into a conversation with Pets support:
+Attach a head reference and, optionally, a thinking reference you have permission to use. Attach them in your Dot chat and paste this:
 
 ```text
-Use your Create Pet workflow to generate a transparent v2 ChatGPT Work pet
+Use your Create Pet workflow to generate a transparent v2 pet
 called Bufo Close-Up. Match the head reference: open eyes, a wide flat muzzle,
 muted olive colour, side-eye and just a hint of throat. Keep the silhouette
 and scale consistent across states.
